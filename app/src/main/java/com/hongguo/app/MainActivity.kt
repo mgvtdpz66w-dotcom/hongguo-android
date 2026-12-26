@@ -595,6 +595,7 @@ suspend fun resolveEpisodeFile(ctx: Context, client: OpenhongguoClient,
         file.absolutePath
     }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PlayerScreen(client: OpenhongguoClient?, store: Store, series: SeriesSummary,
                  episodes: List<Episode>, startIndex: Int, back: () -> Unit) {
